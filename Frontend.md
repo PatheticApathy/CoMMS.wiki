@@ -3,3 +3,12 @@ The frontend is accessed through a website
 
 ## Welcome Page
 The Welcome Page is the first page the user sees. It features a title that welcomes the user to the app with a subtitle stating the app's full name. It also features an overview of what the app is designed for, and a button that redirects the user to the Home Page (will later be changed to redirect to the login page).
+
+## Home Page
+The Home Page is currently only a draft, but it will be the main page which users interact with, showing currently important items.
+
+## Jobs Page
+The Jobs Page is currently only a draft, but it will be updated so that users can use it to navigate to pages for jobs they are currently involved in.
+
+## Navigation Bar
+The Navigation Bar shows up at the side of certain pages, and it is used to navigate between pages such as the Home and Jobs Pages.
