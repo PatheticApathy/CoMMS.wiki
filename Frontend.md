@@ -1,0 +1,1 @@
+The frontend is accessed through a website
