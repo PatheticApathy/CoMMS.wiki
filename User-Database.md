@@ -40,4 +40,4 @@
 
 ### users.go
 
-Used to insert dummy data for testing purposes.# 
+Run this file to insert dummy data for testing purposes.
