@@ -12,3 +12,9 @@ The Jobs Page is currently only a draft, but it will be updated so that users ca
 
 ## Navigation Bar
 The Navigation Bar shows up at the side of certain pages, and it is used to navigate between pages such as the Home and Jobs Pages.
+
+## Signup Page
+The Signup Page is accessed through the login page. It has five information fields: email, phone number, username, password, and confirm password. When all are filled out, the user can click signup to make an account. We are currently in the process of connecting it to the backend.
+
+## Login Page
+The Login Page is accessed directly after the Welcome Page. It has two information fields: username and password. When both are filled out, the user can click login to login to their account.
