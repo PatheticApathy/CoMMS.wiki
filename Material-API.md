@@ -1,7 +1,7 @@
 # Material API
 The material API is the interface layer for interacting with material database.
 
-The host can be set in the .env file in /backend under the name MATERIAL_HOST
+The host can be set in the .env file in the /backend directory under the name MATERIAL_HOST
  and the database under the name MATERIAL_DB
 # Routes 
 Api route documentation can be found [here](https://app.swaggerhub.com/apis/CJW041/material-tracker_api/1.0#/)
