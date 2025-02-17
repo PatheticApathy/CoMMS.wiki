@@ -13,6 +13,9 @@ The Jobs Page is currently only a draft, but it will be updated so that users ca
 ## Navigation Bar
 The Navigation Bar shows up at the side of certain pages, and it is used to navigate between pages such as the Home and Jobs Pages.
 
+## Contacts page
+The Contacts page can be navigated to by going to the navigation bar and clicking contacts. The page displays a table of all the users with their username, first name, last name, company, site, role, email, and phone number. Above the table is a search bar that takes in a text input that filters the users to match what was inputted. When the search button is clicked it updates the table to include only the filtered users.
+
 ## Signup Page
 The Signup Page is accessed through the login page. It has five information fields: email, phone number, username, password, and confirm password. When all are filled out, the user can click signup to make an account. We are currently in the process of connecting it to the backend.
 
