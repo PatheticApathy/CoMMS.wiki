@@ -21,3 +21,6 @@ The Login Page is accessed directly after the Welcome Page. It has two informati
 
 ## Contacts page
 The Contacts page can be navigated to by going to the navigation bar and clicking contacts. The page displays a table of all the users with their username, first name, last name, company, site, role, email, and phone number. Above the table is a search bar that takes in a text input that filters the users to match what was inputted. When the search button is clicked it updates the table to include only the filtered users.
+
+## Material views
+There are currently to pages to view materials, with the only difference being one lets you view all materials and the other is jobsite specific. The material pages will be the main hub for Add,deleting, and checking out materials.
