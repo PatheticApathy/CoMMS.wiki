@@ -25,3 +25,7 @@ The Contacts page can be navigated to by going to the navigation bar and clickin
 ## Material views
 There are currently to pages to view materials, with the only difference being one lets you view all materials and the other is jobsite specific. The material pages will be the main hub for add,deleting, and checking out materials.
 
+## Dashboard
+
+### Profile Page
+
