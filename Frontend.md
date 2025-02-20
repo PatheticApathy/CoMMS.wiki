@@ -4,17 +4,17 @@ The frontend is accessed through a website
 ## Welcome Page
 The Welcome Page is the first page the user sees. It features a title that welcomes the user to the app with a subtitle stating the app's full name. It also features an overview of what the app is designed for, and a button that redirects the user to the Login Page.
 
-## Home Page
+## Home Page (SCRAPPED)
 The Home Page is currently only a draft, but it will be the main page which users interact with, showing currently important items.
 
-## Jobs Page
+## Jobs Page (SCRAPPED)
 The Jobs Page is currently only a draft, but it will be updated so that users can use it to navigate to pages for jobs they are currently involved in.
 
-## Navigation Bar
+## Navigation Bar (SCRAPPED)
 The Navigation Bar shows up at the side of certain pages, and it is used to navigate between pages such as the Home and Jobs Pages.
 
 ## Signup Page
-The Signup Page is accessed through the login page. It has five information fields: email, phone number, username, password, and confirm password. When all are filled out, the user can click signup to make an account. We are currently in the process of connecting it to the backend.
+The Signup Page is accessed through the login page. It has five information fields: email, phone number, username, password, and confirm password. When all are filled out, the user can click signup to make an account.
 
 ## Login Page
 The Login Page is accessed directly after the Welcome Page. It has two information fields: username and password. When both are filled out, the user can click login to login to their account.
@@ -24,3 +24,4 @@ The Contacts page can be navigated to by going to the navigation bar and clickin
 
 ## Material views
 There are currently to pages to view materials, with the only difference being one lets you view all materials and the other is jobsite specific. The material pages will be the main hub for add,deleting, and checking out materials.
+
