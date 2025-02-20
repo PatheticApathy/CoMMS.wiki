@@ -27,5 +27,11 @@ There are currently to pages to view materials, with the only difference being o
 
 ## Dashboard
 
-### Profile Page
+### Profile
+The Profile is accessed by pressing the Account button on the dashboard, then pressing the Profile button on the Account popup. It brings up a popup that displays the user's profile picture, username, name, email, and phone number. There is a button in the lower right of the popup that goes to Edit Profile. Currently does not display currently logged in user.
 
+### Edit Profile
+Edit Profile is accessed by pressing the Edit Profile button on the Profile popup. It brings up a popup above the Profile popup that allows the user to edit their profile picture, username, name, email, and phone number. Currently does not change currently logged in user.
+
+### Logout
+The Logout button is accessed through the Account popup. It logs the user out of their account by deleting their cookie.
