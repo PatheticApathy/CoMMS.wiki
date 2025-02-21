@@ -19,6 +19,12 @@ The Signup Page is accessed through the login page. It has five information fiel
 ## Login Page
 The Login Page is accessed directly after the Welcome Page. It has two information fields: username and password. When both are filled out, the user can click login to login to their account. It creates a cookie that marks the user as logged in.
 
+## Jobsites Page
+The jobsites page is accessed directly from the navigation bar by clicking 'jobsites'. This page lists jobsites that the user is assigned to and allows them to navigate to pages for each specific jobsite.
+
+## Jobsite Page
+The jobsite page is access via the jobsites page. This page includes a map of the jobsite, marked with pointers indicating and linking to specific materials located on the jobsite. There are also buttons to navigate to jobsite contacts and jobsite materials pages, allowing a user to quickly see other users on the jobsite and all materials available to the jobsite. The links on the jobsite markers take the user to this page, but immediately highlights the information available for the specified material.
+
 ## Contacts page
 The Contacts page can be navigated to by going to the navigation bar and clicking contacts. The page displays a table of all the users with their username, first name, last name, company, site, role, email, and phone number. Above the table is a search bar that takes in a text input that filters the users to match what was inputted. When the search button is clicked it updates the table to include only the filtered users.
 
