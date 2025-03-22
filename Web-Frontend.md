@@ -14,7 +14,7 @@ The Login Page is accessed directly after the Welcome Page. It has two informati
 ## Jobsites Page
 The jobsites page is accessed directly from the navigation bar by clicking 'jobsites'. This page lists jobsites that the user is assigned to and allows them to navigate to pages for each specific jobsite.
 
-## Jobsite Page
+### Jobsite Page
 The jobsite page is access via the jobsites page. This page includes a map of the jobsite, marked with pointers indicating and linking to specific materials located on the jobsite. There are also buttons to navigate to jobsite contacts and jobsite materials pages, allowing a user to quickly see other users on the jobsite and all materials available to the jobsite. The links on the jobsite markers take the user to this page, but immediately highlights the information available for the specified material.
 
 ## Contacts page
