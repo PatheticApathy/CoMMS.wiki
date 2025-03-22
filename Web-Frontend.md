@@ -1,20 +1,15 @@
+# Landing Pages
+
 ## Welcome Page
 The Welcome Page is the first page the user sees. It features a title that welcomes the user to the app with a subtitle stating the app's full name. It also features an overview of what the app is designed for, and a button that redirects the user to the Login Page.
-
-## Home Page (SCRAPPED)
-The Home Page is currently only a draft, but it will be the main page which users interact with, showing currently important items.
-
-## Jobs Page (SCRAPPED)
-The Jobs Page is currently only a draft, but it will be updated so that users can use it to navigate to pages for jobs they are currently involved in.
-
-## Navigation Bar (SCRAPPED)
-The Navigation Bar shows up at the side of certain pages, and it is used to navigate between pages such as the Home and Jobs Pages.
 
 ## Signup Page
 The Signup Page is accessed through the login page. It has five information fields: email, phone number, username, password, and confirm password. When all are filled out, the user can click signup to make an account. It creates a cookie that marks the user as logged in.
 
 ## Login Page
 The Login Page is accessed directly after the Welcome Page. It has two information fields: username and password. When both are filled out, the user can click login to login to their account. It creates a cookie that marks the user as logged in.
+
+# Dashboard
 
 ## Jobsites Page
 The jobsites page is accessed directly from the navigation bar by clicking 'jobsites'. This page lists jobsites that the user is assigned to and allows them to navigate to pages for each specific jobsite.
@@ -34,13 +29,22 @@ The Admin page can be navigated to by going to the navigation bar and clicking a
 ## Material views
 There are currently to pages to view materials, with the only difference being one lets you view all materials and the other is jobsite specific. The material pages will be the main hub for add,deleting, and checking out materials.
 
-## Dashboard
+## Account Dropdown Menu
+The Account dropdown menu shows options for Profile and Logout. Profile activates the Profile Popup and Logout deletes the token and redirects to the Welcome Page.
 
-### Profile
+## Profile
 The Profile is accessed by pressing the Account button on the dashboard, then pressing the Profile button on the Account popup. It brings up a popup that displays the user's profile picture, username, name, email, and phone number. There is a button in the lower right of the popup that goes to Edit Profile. Currently does not display currently logged in user.
 
-### Edit Profile
+## Edit Profile
 Edit Profile is accessed by pressing the Edit Profile button on the Profile popup. It brings up a popup above the Profile popup that allows the user to edit their profile picture, username, name, email, and phone number. Currently does not change currently logged in user.
 
-### Logout
-The Logout button is accessed through the Account popup. It logs the user out of their account by deleting their cookie.
+# Scrapped
+
+## Home Page
+The Home Page is currently only a draft, but it will be the main page which users interact with, showing currently important items.
+
+## Jobs Page
+The Jobs Page is currently only a draft, but it will be updated so that users can use it to navigate to pages for jobs they are currently involved in.
+
+## Navigation Bar
+The Navigation Bar shows up at the side of certain pages, and it is used to navigate between pages such as the Home and Jobs Pages.
