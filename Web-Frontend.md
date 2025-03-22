@@ -4,10 +4,10 @@
 The Welcome Page is the first page the user sees. It features a title that welcomes the user to the app with a subtitle stating the app's full name. It also features an overview of what the app is designed for, and a button that redirects the user to the Login Page.
 
 ## Signup Page
-The Signup Page is accessed through the login page. It has five information fields: email, phone number, username, password, and confirm password. When all are filled out, the user can click signup to make an account. It creates a cookie that marks the user as logged in.
+The Signup Page is accessed through the login page. It has five information fields: email, phone number, username, password, and confirm password. When all are filled out, the user can click signup to make an account. It creates a token that marks the user as logged in.
 
 ## Login Page
-The Login Page is accessed directly after the Welcome Page. It has two information fields: username and password. When both are filled out, the user can click login to login to their account. It creates a cookie that marks the user as logged in.
+The Login Page is accessed directly after the Welcome Page. It has two information fields: username and password. When both are filled out, the user can click login to login to their account. It creates a token that marks the user as logged in.
 
 # Dashboard
 
