@@ -28,6 +28,9 @@ The jobsite page is access via the jobsites page. This page includes a map of th
 ## Contacts page
 The Contacts page can be navigated to by going to the navigation bar and clicking contacts. The page displays a table of all the users with their username, first name, last name, company, site, role, email, and phone number. Above the table is a search bar that takes in a text input that filters the users to match what was inputted. When the search button is clicked it updates the table to include only the filtered users.
 
+### Contacts Profile
+Clicking on a user in the table on the contacts page brings up a popup that represents that contact's profile. This popup contains the contact's profile picture, username, name, email, and phone number
+
 ## Admin page
 The Admin page can be navigated to by going to the navigation bar and clicking admin. The page displays a table of all the users with their username, email, phone number, company, site, and role. Above the table are input boxes that allow the user to filter the table. The admin can delete a user, change the company, site, and role of a user. Once the switch table button is pressed, the table switches to a material table. That allows for filtering of the materials, adding a new material, and deleting a material.
 
