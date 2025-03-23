@@ -29,7 +29,8 @@ The Admin page can be navigated to by going to the navigation bar and clicking a
 There are currently to pages to view materials, with the only difference being one lets you view all materials and the other is jobsite specific. The material pages will be the main hub for add,deleting, and checking out materials.
 
 
-### Profile
+## Profile
+
 The Account dropdown menu shows options for Profile and Logout deletes the token and redirects to the Welcome Page.
 
 The Profile is accessed by pressing the Account button on the dashboard, then pressing the Profile button on the Account popup. It brings up a popup that displays the user's profile picture, username, name, email, and phone number. There is a button in the lower right of the popup that goes to Edit Profile.
