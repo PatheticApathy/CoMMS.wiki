@@ -11,9 +11,7 @@ The Login Page is accessed directly after the Welcome Page. It has two informati
 
 # Dashboard
 
-## Jobsites Page
-The jobsites page is accessed directly from the navigation bar by clicking 'jobsites'. This page lists jobsites that the user is assigned to and allows them to navigate to pages for each specific jobsite.
-
+## Jobsite Page
 The jobsite page is access via the jobsites page. This page includes a map of the jobsite, marked with pointers indicating and linking to specific materials located on the jobsite. There are also buttons to navigate to jobsite contacts and jobsite materials pages, allowing a user to quickly see other users on the jobsite and all materials available to the jobsite. The links on the jobsite markers take the user to this page, but immediately highlights the information available for the specified material.
 
 ## Contacts page
@@ -25,8 +23,15 @@ Clicking on a user in the table on the contacts page brings up a popup that repr
 ## Admin page
 The Admin page can be navigated to by going to the navigation bar and clicking admin. The page displays a table of all the users with their username, email, phone number, company, site, and role. Above the table are input boxes that allow the user to filter the table. The admin can delete a user, change the company, site, and role of a user. Once the switch table button is pressed, the table switches to a material table. That allows for filtering of the materials, adding a new material, and deleting a material.
 
-## Material views
-There are currently to pages to view materials, with the only difference being one lets you view all materials and the other is jobsite specific. The material pages will be the main hub for add,deleting, and checking out materials.
+## Material page
+The material page is where users can view materials assigned to their specific Jobsite.
+
+### More Actions
+By clicking more options which opens a popup where users can inspect existing material and checkout logs
+Users can checkin/checkout material from this pop.
+
+### Add actions
+At the bottom right of the screen, there is a plus which brings up another menu where you can add materials and logs for existing materials.
 
 
 ## Profile
