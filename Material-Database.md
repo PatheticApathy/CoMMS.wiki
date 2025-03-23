@@ -10,6 +10,14 @@ The schema of the adatabse![Schema picture goes here](https://github.com/Patheti
 The material database can be populted with material using the [csv_to_material](https://github.com/PatheticApathy/CoMMS/tree/main/scripts/csv_to_material) script.
 Directions on how to use it can also be found there.
 
+## Triggers
+When materials are created, a material log will be created stating  that it was created with the time. 
+Something similar is created on deletions and quantity changes.
+
+The status changes to low stock when the the quantity goes under 30.
+
+When a material is checked out, the last checked out date is changed.
+
 
 ## Minor notes and changes
 
