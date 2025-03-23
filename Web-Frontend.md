@@ -14,7 +14,6 @@ The Login Page is accessed directly after the Welcome Page. It has two informati
 ## Jobsites Page
 The jobsites page is accessed directly from the navigation bar by clicking 'jobsites'. This page lists jobsites that the user is assigned to and allows them to navigate to pages for each specific jobsite.
 
-### Jobsite Page
 The jobsite page is access via the jobsites page. This page includes a map of the jobsite, marked with pointers indicating and linking to specific materials located on the jobsite. There are also buttons to navigate to jobsite contacts and jobsite materials pages, allowing a user to quickly see other users on the jobsite and all materials available to the jobsite. The links on the jobsite markers take the user to this page, but immediately highlights the information available for the specified material.
 
 ## Contacts page
@@ -29,22 +28,11 @@ The Admin page can be navigated to by going to the navigation bar and clicking a
 ## Material views
 There are currently to pages to view materials, with the only difference being one lets you view all materials and the other is jobsite specific. The material pages will be the main hub for add,deleting, and checking out materials.
 
-## Account Dropdown Menu
-The Account dropdown menu shows options for Profile and Logout. Profile activates the Profile Popup and Logout deletes the token and redirects to the Welcome Page.
 
 ### Profile
-The Profile is accessed by pressing the Account button on the dashboard, then pressing the Profile button on the Account popup. It brings up a popup that displays the user's profile picture, username, name, email, and phone number. There is a button in the lower right of the popup that goes to Edit Profile. Currently does not display currently logged in user.
+The Account dropdown menu shows options for Profile and Logout deletes the token and redirects to the Welcome Page.
 
-#### Edit Profile
+The Profile is accessed by pressing the Account button on the dashboard, then pressing the Profile button on the Account popup. It brings up a popup that displays the user's profile picture, username, name, email, and phone number. There is a button in the lower right of the popup that goes to Edit Profile.
+
 Edit Profile is accessed by pressing the Edit Profile button on the Profile popup. It brings up a popup above the Profile popup that allows the user to edit their profile picture, username, name, email, and phone number. Currently does not change currently logged in user.
 
-# Scrapped
-
-## Home Page
-The Home Page is currently only a draft, but it will be the main page which users interact with, showing currently important items.
-
-## Jobs Page
-The Jobs Page is currently only a draft, but it will be updated so that users can use it to navigate to pages for jobs they are currently involved in.
-
-## Navigation Bar
-The Navigation Bar shows up at the side of certain pages, and it is used to navigate between pages such as the Home and Jobs Pages.
