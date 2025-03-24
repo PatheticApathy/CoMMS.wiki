@@ -9,6 +9,8 @@ The Login Page is accessed from the Welcome Page. It has input fields for Userna
 ## Signup Page
 The Signup Page is accessed from the Login Page. It has input fields for Username, Password, Confirm Password, Email, and Phone. A button is pressed to signup and if successful, creates a new user, creates a token that marks that user as logged in, and redirects to the dashboard. There is also a link to the Login Page underneath the button.
 
+# Dashboard
+
 ## Jobsites Page
 Empty for now
 
