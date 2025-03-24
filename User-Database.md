@@ -8,13 +8,26 @@
 
     password TEXT NOT NULL,
 
-    name TEXT NOT NULL,
+    firstname TEXT,
 
-    company TEXT NOT NULL,
+    lastname TEXT,
 
-    site TEXT NOT NULL,
+    company_id INTEGER,
 
-    role TEXT NOT NUll
+    jobsite_id INTEGER,
+
+    role TEXT CHECK(role IN ('admin', 'user')),
+
+    email TEXT NOT NULL UNIQUE,
+
+    phone TEXT NOT NULL UNIQUE,
+
+    profilepicture TEXT,
+
+    FOREIGN KEY(company_id) REFERENCES Company(id),
+
+    FOREIGN KEY(jobsite_id) REFERENCES JobSites(id)
+    
 
 ## Queries
 
