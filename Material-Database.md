@@ -23,3 +23,5 @@ When a material is checked out, the last checked out date is changed.
 
 The checkout logs not contain the amount that was checked out at that time.
 Jobsites and Users have now been moved to the user database, the schema relations still apply, but exist on the API rather than the actual database.
+
+Materials and checkouts now have a column for adding photos. Checkouts has picture for every check-in and every checkout. The picture of the material is changes based on these the last checkout/in. 
