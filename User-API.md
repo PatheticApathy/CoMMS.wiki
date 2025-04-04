@@ -1,4 +1,4 @@
-[User API documentation](https://app.swaggerhub.com/apis-docs/louisianatechunivers/user-api/1.0
+[User API documentation](https://app.swaggerhub.com/apis-docs/louisianatechunivers/user-api/1.0)
 <br>
 ## Config
 The host can be set in the .env file in /backend under the name USER_HOST
