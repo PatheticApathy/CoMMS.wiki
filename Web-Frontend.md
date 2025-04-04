@@ -28,10 +28,14 @@ The material page is where users can view materials assigned to their specific J
 
 ### More Actions
 By clicking more options which opens a popup where users can inspect existing material and checkout logs
-Users can checkin/checkout material from this pop-up.
+Users can checkin/checkout material, add more to the stock of materials, and delete a material form this pop-up.
+<br>
+**UPDATE**: users must now include a picture on checkin and checkout
 
 ### Add actions
 At the bottom right of the screen, there is a plus which brings up another menu where you can add materials and logs for existing materials.
+<br>
+**UPDATE**: You have the option to add picture to materials now.
 
 
 ## Profile
@@ -41,4 +45,9 @@ The Account dropdown menu shows options for Profile and Logout deletes the token
 The Profile is accessed by pressing the Account button on the dashboard, then pressing the Profile button on the Account popup. It brings up a popup that displays the user's profile picture, username, name, email, and phone number. There is a button in the lower right of the popup that goes to Edit Profile.
 
 Edit Profile is accessed by pressing the Edit Profile button on the Profile popup. It brings up a popup above the Profile popup that allows the user to edit their profile picture, username, name, email, and phone number. Currently does not change currently logged in user.
+
+
+# Frontend APi routes
+
+There is one forntend api route "/api/picture" this route is only used to download files as blobs to the front-end public folder for storage of material pictures.
 
