@@ -12,3 +12,10 @@ The user server acts as a proxy for all other services the name space for these 
 * /material: is the proxy route for the material api
 
 * /map: currently this is a WIP but it will host the OSM map
+
+
+## Route orchestration
+
+The routes administration can be controlled by the routes.yaml file
+
+The method and roles can be locked down as sttributes of the route
