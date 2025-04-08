@@ -12,7 +12,10 @@ The Login Page is accessed directly after the Welcome Page. It has two informati
 # Dashboard
 
 ## Jobsite Page
-The jobsite page is access via sidebar, under "Your Jobsites". This page includes a map of the jobsite, marked with pointers indicating and linking to specific materials located on the jobsite. There are also buttons to navigate to contacts and materials pages, allowing a user to quickly see other users on the jobsite and all materials available to the jobsite. The links on the jobsite markers take the user to this page, but immediately highlights the information available for the specified material.
+The jobsite page is access via sidebar, under "Your Jobsites". This page includes a map of the jobsite, marked with pointers indicating and listing information about the specific materials located on the jobsite.
+
+### Jobsite Map
+The jobsite map centers on a selected point for the jobsite's location, then draws the bounds of the jobsite. It attempts to find the bounds via Nominatim based on the latitude and longitude of the given point, but if it cannot find it it defaults to a generalized 100x100 meter square. After this it places material pins based on the latitude and longitude associated with each of them, and these markers provide information about the materials, such as their name, ID, type, and quantity.
 
 ## Contacts page
 The Contacts page can be navigated to by going to the navigation bar and clicking contacts, or through the jobsite page. The page displays a table of all the user that share a company or jobsite with the current user. It provides their username, first name, last name, company, site, role, email, and phone number. Above the table is a search bar that takes in a text input that filters the users to match what was inputted. When the search button is clicked it updates the table to include only the filtered users.
