@@ -18,4 +18,4 @@ The user server acts as a proxy for all other services the name space for these 
 
 The routes administration can be controlled by the routes.yaml file
 
-The method and roles can be locked down as sttributes of the route
+The method and roles can be locked down as attributes of the route
