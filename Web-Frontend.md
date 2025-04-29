@@ -1,7 +1,7 @@
 # Landing Pages
 
 ## Welcome Page
-The Welcome Page is the first page the user sees. It features a title that welcomes the user to the app with a subtitle stating the app's full name. It also features an overview of what the app is designed for, and a button that redirects the user to the Login Page.
+The Welcome Page is the first page the user sees. It features the logo in the top left, a title that welcomes the user to the app with a subtitle stating the app's full name. It also features an overview of what the app is designed for, and a button that redirects the user to the Login Page.
 
 ## Signup Page
 The Signup Page is accessed through the login page. It has five information fields: email, phone number, username, password, and confirm password. When all are filled out, the user can click signup to make an account. It creates a token that marks the user as logged in.
