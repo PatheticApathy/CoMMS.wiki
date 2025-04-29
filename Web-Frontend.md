@@ -51,7 +51,7 @@ The Account dropdown menu shows options for Profile and Logout deletes the token
 
 The Profile is accessed by pressing the Account button on the dashboard, then pressing the Profile button on the Account popup. It brings up a popup that displays the user's profile picture, username, name, email, and phone number. There is a button in the lower right of the popup that goes to Edit Profile.
 
-Edit Profile is accessed by pressing the Edit Profile button on the Profile popup. It brings up a popup above the Profile popup that allows the user to edit their profile picture, username, name, email, and phone number. Currently does not change currently logged in user.
+Edit Profile is accessed by pressing the Edit Profile button on the Profile popup. It brings up a popup above the Profile popup that allows the user to edit their profile picture, username, name, email, and phone number.
 
 
 # Frontend APi routes
