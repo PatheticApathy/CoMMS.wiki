@@ -15,7 +15,8 @@ The Signup Page is accessed from the Login Page. It has input fields for Usernam
 Empty for now
 
 ## Materials Page
-Empty for now
+The materials page is the hub for all material-related actions. Users are greeted with a list of materials, which they can click to get more details, like logs. They can also perform actions on the material, like deleting, adding more, or checking out.
+Almost the same experience as the web, with the added benefit of taking pictures with your camera.
 
 ## Contacts Page
 Empty for now
