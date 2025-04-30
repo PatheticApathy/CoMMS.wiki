@@ -12,7 +12,7 @@ The Signup Page is accessed from the Login Page. It has input fields for Usernam
 # Dashboard
 
 ## Jobsites Page
-Empty for now
+The jobsite page displays a map of the user's current jobsite, drawing a polygon around the site's bounds. It also drops markers onto the site to show the location and information about each of the materials found there. These pins will all briefly show, then any pins too close will be hidden. Zooming in will reveal all pins. Tapping these pins will reveal specific information about the materials stored in that location.
 
 ## Materials Page
 The materials page is the hub for all material-related actions. Users are greeted with a list of materials, which they can click to get more details, like logs. They can also perform actions on the material, like deleting, adding more, or checking out.
